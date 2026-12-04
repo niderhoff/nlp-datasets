@@ -212,3 +212,7 @@ Alphabetical list of free/public domain datasets with text data for use in Natur
 ## Datasets (Kinyarwanda and Kirundi)
 
 *  [KINNEWS and KIRNEWS](https://github.com/Andrews2017/KINNEWS-and-KIRNEWS-Corpus): Two annotated and cleaned datasets of more than 20k Kinyarwanda and 4k Kirundi news articles. (65 MB)
+
+## Datasets (Pashto)
+
+*   [Pushto Dictionary 1,000-word Pashto lexicon sample](https://doi.org/10.5281/zenodo.24692597): 1,000 Pashto lemmas with English and Urdu glosses, romanization and part-of-speech tags. CC BY 4.0 sample from Pushto Dictionary (126,232 entries, free to read at pushtodictionary.com); also on Hugging Face as Aziz0346/pushto-dictionary-1000-words.
