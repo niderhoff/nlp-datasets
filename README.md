@@ -24,6 +24,7 @@ Alphabetical list of free/public domain datasets with text data for use in Natur
 
 *   [Crosswikis](http://nlp.stanford.edu/data/crosswikis-data.tar.bz2/): English-phrase-to-associated-Wikipedia-article database. Paper. (11 GB)
 
+*   [Daily Game Toolkit](https://github.com/diaozxin007/daily-game-toolkit/tree/main/bank): 17,234 English trivia questions from [Daily List](https://dailylist.games/) in eight JSON files, with source links for accepted answers and aliases where available. Useful for multi-answer question answering and entity matching.
 *   [DBpedia](http://aws.amazon.com/de/datasets/dbpedia-3-5-1/?tag=datasets%23keywords%23encyclopedic): a community effort to extract structured information from Wikipedia and to make this information available on the Web (17 GB)
 
 *   [Death Row](http://www.tdcj.state.tx.us/death_row/dr_executed_offenders.html): last words of every inmate executed since 1984 online (HTML table)
